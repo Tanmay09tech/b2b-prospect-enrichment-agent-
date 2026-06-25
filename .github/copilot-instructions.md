@@ -1,0 +1,6 @@
+- [ ] Project: B2B Prospect Enrichment & Filtering Agent
+- [ ] Purpose: scaffold an AI agent workflow that discovers prospects, enriches firmographic and technographic data, and applies business filters.
+- [ ] Language: TypeScript
+- [ ] Framework: Node.js
+- [ ] Task: create startup code, configuration, and documentation.  
+- [ ] Follow-up: implement real connector integrations once scaffold is approved.
